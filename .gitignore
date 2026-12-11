@@ -53712,23 +53712,3 @@ build/
 *.sqlite3
 database/*.db
 models_store/*.pt
-
-# System files
-.DS_Store
-Thumbs.db
-
-# VS Code settings
-.vscode/
-# Python
-venv/
-env/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-
-# Backend Env & Keys
-.env
-.env.local
-
